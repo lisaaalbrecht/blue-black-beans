@@ -1,4 +1,4 @@
-# starter-project
+# Blue-Black-Beans
 Hobby programming project
 
 Meant to practice properly with:
